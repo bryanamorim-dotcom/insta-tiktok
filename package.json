@@ -1,0 +1,9 @@
+{
+  "name": "ig2tiktok",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": { "start": "node server.mjs" },
+  "dependencies": { "express": "^4.21.0", "web-push": "^3.6.7" }
+}
